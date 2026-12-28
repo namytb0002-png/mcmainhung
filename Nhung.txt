@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- THAY ĐỔI TIÊU ĐỀ TRANG WEB TẠI ĐÂY -->
+    <title>MC Mai Nhung | Event Host & Bilingual MC</title>
+    <meta name="description" content="Portfolio chính thức của MC Mai Nhung - MC Sự Kiện Chuyên Nghiệp, Gala Dinner, Hội Nghị, Khai Trương và Tiệc Cưới Sang Trọng tại Hà Nội & Toàn quốc.">
+
+    <!-- Google Fonts: Playfair Display (Tiêu đề sang trọng) & Be Vietnam Pro (Nội dung tiếng Việt sắc nét) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: {
+                            950: '#060608',
+                            900: '#0a0a0c',
+                            800: '#121216',
+                            700: '#1b1b22',
+                        },
+                        gold: {
+                            light: '#f5df98',
+                            DEFAULT: '#d4af37',
+                            dark: '#b38d22',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS cho hiệu ứng ánh kim, kính mờ và chuyển động mượt -->
+    <style>
+        body {
+            background-color: #0a0a0c;
+            color: #e6e6ea;
+            font-family: 'Be Vietnam Pro', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Thanh cuộn tinh tế */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #272730;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d4af37;
+        }
+
+        /* Chữ ánh vàng gold */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #f5df98 0%, #d4af37 52%, #b38d22 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Đường kẻ phân cách mảnh ánh vàng */
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.45) 50%, transparent 100%);
+        }
+
+        /* Ánh sáng sân khấu dịu ở Hero */
+        .hero-glow {
+            background: radial-gradient(circle at 72% 30%, rgba(212, 175, 55, 0.14) 0%, rgba(212, 175, 55, 0.04) 38%, rgba(10, 10, 12, 0) 72%);
+        }
+
+        /* Header kính mờ khi cuộn */
+        .glass-header {
+            background: rgba(10, 10, 12, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+        }
+
+        /* Nút chính ánh kim */
+        .btn-gold {
+            position: relative;
+            background: linear-gradient(135deg, #f5df98 0%, #d4af37 55%, #b38d22 100%);
+            color: #0a0a0c;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.25);
+        }
+        .btn-gold::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 55%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+            transform: skewX(-24deg);
+            transition: left 0.6s ease;
+        }
+        .btn-gold:hover::before {
+            left: 145%;
+        }
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(212, 175, 55, 0.42);
+        }
+
+        /* Nút viền vàng */
+        .btn-outline-gold {
+            border: 1px solid rgba(212, 175, 55, 0.55);
+            color: #f5df98;
+            background: rgba(212, 175, 55, 0.05);
+            transition: all 0.3s ease;
+        }
+        .btn-outline-gold:hover {
+            background: rgba(212, 175, 55, 0.15);
+            border-color: #f5df98;
+            transform: translateY(-2px);
+        }
+
+        /* Thẻ dịch vụ & sự kiện */
+        .luxury-card {
+            background: linear-gradient(180deg, #14141a 0%, #101014 100%);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+        .luxury-card:hover {
+            border-color: rgba(212, 175, 55, 0.55);
+            transform: translateY(-5px);
+            box-shadow: 0 16px 32px -12px rgba(0, 0, 0, 0.75), 0 0 18px rgba(212, 175, 55, 0.12);
+        }
+
+        /* Fallback nền đẹp khi ảnh đang tải */
+        .img-fallback-bg {
+            background: linear-gradient(135deg, #16161d 0%, #0d0d11 100%);
+        }
+
+        /* Hiệu ứng xuất hiện nhẹ nhàng khi cuộn */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Nút lọc đang chọn */
+        .filter-btn.active {
+            background: linear-gradient(135deg, #f5df98 0%, #d4af37 100%);
+            color: #0a0a0c;
+            border-color: #d4af37;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian-900">
+
+    <!-- ==================== 1. THANH ĐIỀU HƯỚNG (HEADER) ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between">
+                <!-- THAY ĐỔI TÊN LOGO TẠI ĐÂY -->
+                <a href="#hero" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full border border-gold/60 bg-obsidian-800/90 flex items-center justify-center group-hover:border-gold-light transition-colors">
+                        <span class="font-serif text-lg font-bold text-gold-gradient tracking-wider">MN</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-lg sm:text-xl font-bold tracking-widest text-gold-gradient">MC MAI NHUNG</span>
+                        <span class="text-[10px] uppercase tracking-[0.22em] text-gray-400">Event Host & Bilingual MC</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-300">
+                    <a href="#about" class="hover:text-gold-light transition-colors">Giới thiệu</a>
+                    <a href="#services" class="hover:text-gold-light transition-colors">Lĩnh vực</a>
+                    <a href="#events" class="hover:text-gold-light transition-colors">Sự kiện</a>
+                    <a href="#gallery" class="hover:text-gold-light transition-colors">Thư viện ảnh</a>
+                    <a href="#contact" class="hover:text-gold-light transition-colors">Liên hệ</a>
+                </nav>
+
+                <!-- Nút Đặt Lịch & Menu Mobile -->
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold btn-gold">
+                        <span>Đặt Lịch Ngay</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Mở menu" class="lg:hidden w-10 h-10 rounded-xl border border-gold/35 flex items-center justify-center text-gold-light hover:bg-gold/10 transition-colors">
+                        <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile mượt mà -->
+        <div id="mobile-menu" class="hidden lg:hidden mt-3 mx-4 rounded-2xl bg-obsidian-800/95 backdrop-blur-xl border border-gold/25 p-5 shadow-2xl">
+            <div class="flex flex-col space-y-2 text-center">
+                <a href="#about" class="mobile-link py-2.5 text-gray-200 hover:text-gold-light font-medium rounded-xl hover:bg-white/5 transition-colors">Giới thiệu</a>
+                <a href="#services" class="mobile-link py-2.5 text-gray-200 hover:text-gold-light font-medium rounded-xl hover:bg-white/5 transition-colors">Lĩnh vực</a>
+                <a href="#events" class="mobile-link py-2.5 text-gray-200 hover:text-gold-light font-medium rounded-xl hover:bg-white/5 transition-colors">Sự kiện</a>
+                <a href="#gallery" class="mobile-link py-2.5 text-gray-200 hover:text-gold-light font-medium rounded-xl hover:bg-white/5 transition-colors">Thư viện ảnh</a>
+                <a href="#contact" class="mobile-link py-2.5 text-gray-200 hover:text-gold-light font-medium rounded-xl hover:bg-white/5 transition-colors">Liên hệ</a>
+                <div class="pt-2">
+                    <a href="#contact" class="mobile-link block w-full py-3 rounded-xl font-semibold btn-gold">Đặt Lịch Ngay</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden hero-glow">
+        <div class="absolute top-24 left-8 w-64 h-64 bg-gold/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-12 right-8 w-80 h-80 bg-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Cột nội dung trái -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-gold/35 bg-gold/5 text-gold-light text-xs tracking-[0.2em] uppercase font-medium">
+                        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                        <span>EVENT HOST &amp; BILINGUAL MC</span>
+                    </div>
+
+                    <!-- THAY ĐỔI TÊN & SLOGAN TẠI ĐÂY -->
+                    <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.12] text-white">
+                        <span class="text-gold-gradient">MC MAI NHUNG</span>
+                    </h1>
+
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Phong thái <strong class="text-white font-medium">sang trọng, bản lĩnh sân khấu</strong> và khả năng truyền cảm hứng tinh tế. Đồng hành cùng doanh nghiệp và khách hàng kiến tạo nên những khoảnh khắc sự kiện trọn vẹn, đẳng cấp và giàu dấu ấn.
+                    </p>
+
+                    <!-- 2 Nút hành động -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-full font-semibold text-sm sm:text-base btn-gold flex items-center justify-center gap-2.5">
+                            <i class="fa-regular fa-calendar-check"></i>
+                            <span>Đặt lịch dẫn sự kiện</span>
+                        </a>
+                        <a href="#events" class="w-full sm:w-auto px-8 py-4 rounded-full font-medium text-sm sm:text-base btn-outline-gold flex items-center justify-center gap-2.5">
+                            <span>Xem hồ sơ sự kiện</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- 3 Chỉ số nổi bật -->
+                    <!-- THAY ĐỔI SỐ LIỆU KINH NGHIỆM TẠI ĐÂY -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 mt-6 border-t border-white/10 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <div class="font-serif text-3xl sm:text-4xl font-bold text-gold-gradient">5+</div>
+                            <div class="text-xs sm:text-sm text-gray-400 mt-1">Năm kinh nghiệm</div>
+                        </div>
+                        <div class="border-x border-white/10 px-2">
+                            <div class="font-serif text-3xl sm:text-4xl font-bold text-gold-gradient">300+</div>
+                            <div class="text-xs sm:text-sm text-gray-400 mt-1">Sự kiện thành công</div>
+                        </div>
+                        <div>
+                            <div class="font-serif text-3xl sm:text-4xl font-bold text-gold-gradient">100+</div>
+                            <div class="text-xs sm:text-sm text-gray-400 mt-1">Đối tác doanh nghiệp</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột ảnh chân dung phải -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-72 sm:w-80 lg:w-full max-w-md">
+                        <div class="absolute -inset-3 rounded-[2rem] border border-gold/40 rotate-3 pointer-events-none"></div>
+                        <div class="absolute -inset-3 rounded-[2rem] border border-gold/20 -rotate-2 pointer-events-none"></div>
+
+                        <div class="relative rounded-[1.75rem] overflow-hidden img-fallback-bg border border-gold/30 shadow-2xl aspect-[3/4]">
+                            <!-- THAY ĐỔI ẢNH CHÂN DUNG HERO TẠI ĐÂY (Đặt ảnh vào thư mục images/ ví dụ: images/hero.jpg) -->
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85"
+                                 alt="MC Mai Nhung - Event Host & Bilingual MC"
+                                 class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x800/121216/d4af37?text=MC+Mai+Nhung';">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-5 left-5 right-5 p-4 rounded-2xl bg-obsidian-900/85 backdrop-blur-md border border-gold/30 flex items-center justify-between">
+                                <div>
+                                    <p class="font-serif text-lg font-bold text-gold-light">MC Mai Nhung</p>
+                                    <p class="text-xs text-gray-300">Hà Nội • Toàn quốc</p>
+                                </div>
+                                <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/50 flex items-center justify-center text-gold">
+                                    <i class="fa-solid fa-microphone-lines"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gold-divider max-w-5xl mx-auto"></div>
+
+    <!-- ==================== 3. GIỚI THIỆU (ABOUT) ==================== -->
+    <section id="about" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center reveal">
+                <!-- Khung ảnh chân dung viền vàng nghệ thuật -->
+                <div class="lg:col-span-5">
+                    <div class="relative max-w-md mx-auto">
+                        <div class="absolute top-5 -left-5 w-full h-full rounded-3xl border-2 border-gold/40 pointer-events-none hidden sm:block"></div>
+                        <div class="relative rounded-3xl overflow-hidden img-fallback-bg border border-white/10 shadow-2xl aspect-[4/5]">
+                            <!-- THAY ĐỔI ẢNH GIỚI THIỆU TẠI ĐÂY (ví dụ: images/about.jpg) -->
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=85"
+                                 alt="Chân dung MC Mai Nhung"
+                                 class="w-full h-full object-cover"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x750/121216/d4af37?text=About+MC+Mai+Nhung';">
+                        </div>
+                        <div class="absolute -bottom-5 -right-3 sm:-right-6 bg-obsidian-800 border border-gold/50 rounded-2xl p-4 shadow-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-xl bg-gold/15 flex items-center justify-center text-gold text-xl">
+                                    <i class="fa-solid fa-award"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[11px] text-gray-400 uppercase tracking-wider">Phong cách</p>
+                                    <p class="font-serif text-base font-bold text-gold-light">Sang trọng • Tinh tế</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nội dung giới thiệu -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div>
+                        <span class="text-gold text-xs sm:text-sm font-semibold uppercase tracking-[0.25em]">Về MC Mai Nhung</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
+                            Sang Trọng — Tinh Tế — <span class="text-gold-gradient italic">Linh Hoạt</span>
+                        </h2>
+                    </div>
+
+                    <!-- THAY ĐỔI ĐOẠN GIỚI THIỆU BẢN THÂN TẠI ĐÂY -->
+                    <p class="text-gray-300 leading-relaxed font-light">
+                        Với hơn 5 năm đồng hành cùng hàng trăm sân khấu lớn nhỏ, <strong class="text-white font-medium">MC Mai Nhung</strong> luôn đặt sự chỉn chu và cảm xúc của khán giả làm trọng tâm. Từ không khí trang trọng của hội nghị cấp cao, sự bùng nổ của đêm Gala Dinner cho đến những giây phút lắng đọng trong tiệc cưới sang trọng, Mai Nhung luôn biến hóa nhịp nhàng để truyền tải trọn vẹn thông điệp của từng sự kiện.
+                    </p>
+
+                    <!-- Các điểm mạnh nổi bật dạng thẻ gọn gàng -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                        <div class="p-4 rounded-2xl bg-obsidian-800/90 border border-white/5 hover:border-gold/35 transition-colors">
+                            <i class="fa-solid fa-volume-high text-gold text-lg mb-2.5"></i>
+                            <h4 class="text-white font-semibold text-sm">Giọng Nói Truyền Cảm</h4>
+                            <p class="text-xs text-gray-400 mt-1.5 leading-relaxed">Âm sắc ấm áp, rõ nét, làm chủ không gian sân khấu lớn.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-obsidian-800/90 border border-white/5 hover:border-gold/35 transition-colors">
+                            <i class="fa-solid fa-language text-gold text-lg mb-2.5"></i>
+                            <h4 class="text-white font-semibold text-sm">Dẫn Dắt Song Ngữ</h4>
+                            <p class="text-xs text-gray-400 mt-1.5 leading-relaxed">Chuyển ngữ Việt - Anh tự nhiên cho sự kiện có khách quốc tế.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-obsidian-800/90 border border-white/5 hover:border-gold/35 transition-colors">
+                            <i class="fa-solid fa-wand-magic-sparkles text-gold text-lg mb-2.5"></i>
+                            <h4 class="text-white font-semibold text-sm">Xử Lý Nhạy Bén</h4>
+                            <p class="text-xs text-gray-400 mt-1.5 leading-relaxed">Ứng biến linh hoạt, giữ nhịp chương trình mượt mà tuyệt đối.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. LĨNH VỰC DẪN CHƯƠNG TRÌNH (SERVICES) ==================== -->
+    <section id="services" class="py-20 lg:py-28 bg-obsidian-800/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="text-gold text-xs sm:text-sm font-semibold uppercase tracking-[0.25em]">Chuyên Môn</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
+                    Lĩnh Vực <span class="text-gold-gradient italic">Dẫn Chương Trình</span>
+                </h2>
+                <p class="text-gray-400 mt-4 text-sm sm:text-base font-light">
+                    Đa dạng phong cách dẫn dắt, đáp ứng trọn vẹn tiêu chuẩn khắt khe của doanh nghiệp và khách hàng cá nhân.
+                </p>
+            </div>
+
+            <!-- 4 Thẻ dịch vụ sang trọng -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+                <!-- Card 1 -->
+                <div class="luxury-card rounded-3xl p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold text-2xl mb-6">
+                            <i class="fa-solid fa-champagne-glasses"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-3">Gala Dinner &amp; Year End Party</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed font-light">
+                            Khuấy động không khí đêm tiệc tri ân, vinh danh và tất niên doanh nghiệp với nguồn năng lượng bùng nổ và gắn kết.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5 text-xs text-gold-light flex items-center justify-between">
+                        <span>Sôi động • Bùng nổ</span>
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="luxury-card rounded-3xl p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold text-2xl mb-6">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-3">Hội Nghị &amp; Ra Mắt Sản Phẩm</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed font-light">
+                            Phong thái chuẩn mực, sắc sảo cho hội thảo cấp cao, lễ ký kết hợp tác, tọa đàm và sự kiện giới thiệu thương hiệu mới.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5 text-xs text-gold-light flex items-center justify-between">
+                        <span>Trang trọng • Chuyên sâu</span>
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="luxury-card rounded-3xl p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold text-2xl mb-6">
+                            <i class="fa-solid fa-ribbon"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-3">Khai Trương &amp; Khánh Thành</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed font-light">
+                            Tạo dấu ấn khởi đầu thịnh vượng cho lễ khai trương showroom, động thổ, khánh thành nhà máy và dự án bất động sản.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5 text-xs text-gold-light flex items-center justify-between">
+                        <span>Rạng rỡ • Chuyên nghiệp</span>
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="luxury-card rounded-3xl p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold text-2xl mb-6">
+                            <i class="fa-solid fa-gem"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-3">Tiệc Cưới Sang Trọng (Wedding MC)</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed font-light">
+                            Kể câu chuyện tình yêu đầy tinh tế, dẫn dắt nghi lễ và tiệc tối văn minh, ấm cúng tại khách sạn 5 sao &amp; resort cao cấp.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5 text-xs text-gold-light flex items-center justify-between">
+                        <span>Lãng mạn • Tinh tế</span>
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. SỰ KIỆN NỔI BẬT (PORTFOLIO / EVENTS) ==================== -->
+    <section id="events" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+                <div>
+                    <span class="text-gold text-xs sm:text-sm font-semibold uppercase tracking-[0.25em]">Hồ Sơ Sự Kiện</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
+                        Sự Kiện <span class="text-gold-gradient italic">Nổi Bật</span>
+                    </h2>
+                </div>
+
+                <!-- Thanh bộ lọc tương tác -->
+                <div class="flex flex-wrap gap-2" id="event-filters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm border border-gold/30 text-gray-300 hover:border-gold transition-all">Tất cả</button>
+                    <button data-filter="conference" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm border border-white/10 text-gray-300 hover:border-gold transition-all">Hội nghị</button>
+                    <button data-filter="gala" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm border border-white/10 text-gray-300 hover:border-gold transition-all">Gala Dinner</button>
+                    <button data-filter="opening" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm border border-white/10 text-gray-300 hover:border-gold transition-all">Khai trương</button>
+                    <button data-filter="wedding" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm border border-white/10 text-gray-300 hover:border-gold transition-all">Tiệc cưới</button>
+                </div>
+            </div>
+
+            <!-- Lưới 6 sự kiện tiêu biểu -->
+            <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 reveal"></div>
+        </div>
+    </section>
+
+    <div class="gold-divider max-w-5xl mx-auto"></div>
+
+    <!-- ==================== 6. THƯ VIỆN HÌNH ẢNH (GALLERY) ==================== -->
+    <section id="gallery" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="text-gold text-xs sm:text-sm font-semibold uppercase tracking-[0.25em]">Khoảnh Khắc Sân Khấu</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
+                    Thư Viện <span class="text-gold-gradient italic">Hình Ảnh</span>
+                </h2>
+                <p class="text-gray-400 mt-3 text-sm font-light">Nhấn vào từng hình ảnh để xem kích thước đầy đủ.</p>
+            </div>
+
+            <!-- Lưới ảnh sự kiện -->
+            <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 reveal"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. ĐÁNH GIÁ TỪ KHÁCH HÀNG (TESTIMONIALS) ==================== -->
+    <section class="py-20 lg:py-24 bg-obsidian-800/40 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="text-gold text-xs sm:text-sm font-semibold uppercase tracking-[0.25em]">Cảm Nhận Đối Tác</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+                    Khách Hàng Nói Về <span class="text-gold-gradient italic">MC Mai Nhung</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+                <div class="p-7 rounded-3xl bg-obsidian-900/90 border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-sm mb-4 space-x-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed italic font-light">
+                            "MC Mai Nhung dẫn dắt cực kỳ chuyên nghiệp và sang trọng. Hội nghị khách hàng của chúng tôi có nhiều thay đổi kịch bản phút chót nhưng bạn xử lý rất mượt mà, giữ mạch sự kiện hoàn hảo."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5">
+                        <p class="font-semibold text-white text-sm">Chị Lan Phương</p>
+                        <p class="text-xs text-gold/80">Giám đốc Sự kiện • Horizon Media</p>
+                    </div>
+                </div>
+
+                <div class="p-7 rounded-3xl bg-obsidian-900/90 border border-gold/25 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-sm mb-4 space-x-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed italic font-light">
+                            "Đêm Gala Dinner 600 nhân sự của công ty thực sự bùng nổ nhờ nguồn năng lượng tích cực và sự duyên dáng của Mai Nhung. Chắc chắn sẽ tiếp tục hợp tác trong các sự kiện tới."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5">
+                        <p class="font-semibold text-white text-sm">Anh Đức Minh</p>
+                        <p class="text-xs text-gold/80">Trưởng phòng Truyền thông • Tập đoàn Tài chính</p>
+                    </div>
+                </div>
+
+                <div class="p-7 rounded-3xl bg-obsidian-900/90 border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-sm mb-4 space-x-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-gray-300 leading-relaxed italic font-light">
+                            "Cảm ơn Mai Nhung đã biến tiệc cưới của hai vợ chồng mình trở nên ấm cúng, văn minh và tràn đầy cảm xúc. Gia đình hai bên và bạn bè ai cũng dành lời khen cho MC."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5">
+                        <p class="font-semibold text-white text-sm">Tuấn Anh &amp; Khánh Linh</p>
+                        <p class="text-xs text-gold/80">Khách hàng Tiệc cưới • JW Marriott Hà Nội</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. LIÊN HỆ & ĐẶT LỊCH (CONTACT & BOOKING) ==================== -->
+    <section id="contact" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 reveal">
+                <!-- Cột trái: Thông tin liên hệ nhanh -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-gold text-xs sm:text-sm font-semibold uppercase tracking-[0.25em]">Liên Hệ &amp; Booking</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
+                            Kết Nối Cho <span class="text-gold-gradient italic">Sự Kiện Của Bạn</span>
+                        </h2>
+                        <p class="text-gray-400 mt-4 text-sm sm:text-base font-light">
+                            Liên hệ trực tiếp qua Hotline/Zalo để kiểm tra lịch trống nhanh nhất hoặc gửi thông tin chương trình qua biểu mẫu bên cạnh.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- THAY ĐỔI SỐ ĐIỆN THOẠI / ZALO TẠI ĐÂY -->
+                        <div class="p-4 rounded-2xl bg-obsidian-800 border border-white/5 flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-400">Hotline / Zalo</p>
+                                    <p class="text-white font-semibold tracking-wide">0912 345 678</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button onclick="copyText('0912345678', 'Đã sao chép số điện thoại MC Mai Nhung!')" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-gold/20 text-xs text-gold-light border border-gold/20 transition-colors">
+                                    <i class="fa-regular fa-copy mr-1"></i>Copy
+                                </button>
+                                <!-- THAY ĐỔI LINK ZALO CỦA BẠN TẠI ĐÂY (https://zalo.me/SoDienThoai) -->
+                                <a href="https://zalo.me/0912345678" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl bg-gold/15 hover:bg-gold/30 text-xs text-gold-light border border-gold/40 transition-colors">
+                                    Mở Zalo
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- THAY ĐỔI EMAIL LIÊN HỆ TẠI ĐÂY -->
+                        <div class="p-4 rounded-2xl bg-obsidian-800 border border-white/5 flex items-center justify-between gap-3">
+                            <div class="flex items-center gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold">
+                                    <i class="fa-regular fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-400">Email công việc</p>
+                                    <p class="text-white font-medium text-sm sm:text-base">booking@mcmainhung.vn</p>
+                                </div>
+                            </div>
+                            <button onclick="copyText('booking@mcmainhung.vn', 'Đã sao chép Email!')" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-gold/20 text-xs text-gold-light border border-gold/20 transition-colors">
+                                <i class="fa-regular fa-copy mr-1"></i>Copy
+                            </button>
+                        </div>
+
+                        <!-- Khu vực hoạt động -->
+                        <div class="p-4 rounded-2xl bg-obsidian-800 border border-white/5 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400">Khu vực hoạt động</p>
+                                <p class="text-white font-medium">Hà Nội &amp; Toàn quốc</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mạng xã hội -->
+                    <div class="pt-2">
+                        <p class="text-xs uppercase tracking-widest text-gray-400 mb-3">Kết nối mạng xã hội</p>
+                        <div class="flex items-center gap-3">
+                            <!-- THAY ĐỔI LINK FACEBOOK TẠI ĐÂY -->
+                            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-11 h-11 rounded-full bg-obsidian-800 border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-gray-300 transition-all">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <!-- THAY ĐỔI LINK ZALO TẠI ĐÂY -->
+                            <a href="https://zalo.me/0912345678" target="_blank" rel="noopener noreferrer" aria-label="Zalo" class="w-11 h-11 rounded-full bg-obsidian-800 border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-gray-300 text-xs font-bold transition-all">
+                                Zalo
+                            </a>
+                            <!-- THAY ĐỔI LINK TIKTOK TẠI ĐÂY -->
+                            <a href="https://tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-11 h-11 rounded-full bg-obsidian-800 border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-gray-300 transition-all">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </a>
+                            <!-- THAY ĐỔI LINK YOUTUBE TẠI ĐÂY -->
+                            <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-11 h-11 rounded-full bg-obsidian-800 border border-white/10 hover:border-gold hover:text-gold flex items-center justify-center text-gray-300 transition-all">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Form đặt lịch sự kiện -->
+                <div class="lg:col-span-7">
+                    <div class="p-6 sm:p-8 lg:p-10 rounded-3xl bg-obsidian-800/90 border border-gold/25 shadow-2xl">
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">Form Đặt Lịch Sự Kiện</h3>
+                        <p class="text-sm text-gray-400 mb-6">Vui lòng để lại thông tin dự kiến, MC Mai Nhung sẽ phản hồi sớm nhất.</p>
+
+                        <!--
+                            THAY ĐỔI LINK FORMSPREE TẠI ĐÂY NẾU MUỐN NHẬN EMAIL THẬT:
+                            1. Đăng ký miễn phí tại https://formspree.io/ và tạo 1 Form mới.
+                            2. Dán đường dẫn (VD: https://formspree.io/f/xxxxxx) vào thuộc tính data-formspree bên dưới.
+                        -->
+                        <form id="booking-form" data-formspree="" class="space-y-5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Họ và tên *</label>
+                                    <input type="text" name="name" id="bf-name" required placeholder="VD: Nguyễn Minh Anh"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-obsidian-900 border border-white/10 text-white text-sm focus:outline-none focus:border-gold transition-colors">
+                                </div>
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Số điện thoại / Zalo *</label>
+                                    <input type="tel" name="phone" id="bf-phone" required placeholder="VD: 0987 654 321"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-obsidian-900 border border-white/10 text-white text-sm focus:outline-none focus:border-gold transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Loại sự kiện *</label>
+                                    <select name="event_type" id="bf-type" required
+                                            class="w-full px-4 py-3.5 rounded-xl bg-obsidian-900 border border-white/10 text-white text-sm focus:outline-none focus:border-gold transition-colors">
+                                        <option value="">-- Chọn loại sự kiện --</option>
+                                        <option value="Gala Dinner & Year End Party">Gala Dinner &amp; Year End Party</option>
+                                        <option value="Hội Nghị & Ra Mắt Sản Phẩm">Hội Nghị &amp; Ra Mắt Sản Phẩm</option>
+                                        <option value="Khai Trương & Khánh Thành">Khai Trương &amp; Khánh Thành</option>
+                                        <option value="Tiệc Cưới Sang Trọng">Tiệc Cưới Sang Trọng (Wedding MC)</option>
+                                        <option value="Khác">Sự kiện khác</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Ngày dự kiến</label>
+                                    <input type="date" name="event_date" id="bf-date"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-obsidian-900 border border-white/10 text-white text-sm focus:outline-none focus:border-gold transition-colors [color-scheme:dark]">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Ghi chú (Địa điểm, quy mô, yêu cầu...)</label>
+                                <textarea name="message" id="bf-message" rows="4" placeholder="Chia sẻ thêm về chương trình của bạn..."
+                                          class="w-full px-4 py-3.5 rounded-xl bg-obsidian-900 border border-white/10 text-white text-sm focus:outline-none focus:border-gold transition-colors resize-none"></textarea>
+                            </div>
+
+                            <div id="form-feedback" class="hidden p-4 rounded-xl text-sm"></div>
+
+                            <button type="submit" id="submit-btn" class="w-full py-4 rounded-xl font-semibold text-sm sm:text-base btn-gold flex items-center justify-center gap-2">
+                                <i class="fa-regular fa-paper-plane"></i>
+                                <span>Gửi Yêu Cầu Đặt Lịch</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. FOOTER ==================== -->
+    <footer class="py-10 bg-obsidian-950 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <span class="font-serif text-lg font-bold text-gold-gradient tracking-widest">MC MAI NHUNG</span>
+                <span class="text-gray-600">|</span>
+                <span class="text-xs text-gray-500">© 2026 Bản quyền thuộc về MC Mai Nhung.</span>
+            </div>
+            <a href="#hero" class="inline-flex items-center gap-2 text-xs text-gray-400 hover:text-gold-light transition-colors px-4 py-2 rounded-full border border-white/10 hover:border-gold/40">
+                <span>Lên đầu trang</span>
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL CHI TIẾT SỰ KIỆN ==================== -->
+    <div id="event-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="relative w-full max-w-2xl rounded-3xl bg-obsidian-800 border border-gold/30 overflow-hidden shadow-2xl">
+            <button onclick="closeEventModal()" aria-label="Đóng" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-obsidian-950/80 text-white hover:text-gold flex items-center justify-center border border-white/10 transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="aspect-[16/9] w-full img-fallback-bg overflow-hidden">
+                <img id="em-img" src="" alt="" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 sm:p-8 space-y-4">
+                <div class="flex flex-wrap items-center gap-3 text-xs">
+                    <span id="em-category" class="px-3 py-1 rounded-full bg-gold/15 text-gold-light border border-gold/30 font-medium"></span>
+                    <span id="em-scale" class="text-gray-400"></span>
+                </div>
+                <h3 id="em-title" class="font-serif text-2xl sm:text-3xl font-bold text-white"></h3>
+                <div class="py-3 border-y border-white/10 text-sm">
+                    <span class="text-xs text-gray-400">Vai trò đảm nhận: </span>
+                    <span id="em-role" class="text-gold-light font-medium"></span>
+                </div>
+                <p id="em-desc" class="text-sm text-gray-300 leading-relaxed font-light"></p>
+                <div class="pt-2 flex justify-end">
+                    <a href="#contact" onclick="closeEventModal()" class="px-6 py-2.5 rounded-full text-sm font-semibold btn-gold">Đặt lịch sự kiện tương tự</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTBOX THƯ VIỆN ẢNH ==================== -->
+    <div id="lightbox-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-black/95 backdrop-blur-md">
+        <button onclick="closeLightbox()" aria-label="Đóng" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-gold hover:text-obsidian-950 text-white flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+
+        <button onclick="changeLightbox(-1)" aria-label="Ảnh trước" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/10 hover:bg-gold hover:text-obsidian-950 text-white flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="max-w-4xl w-full flex flex-col items-center">
+            <img id="lb-img" src="" alt="" class="max-h-[76vh] w-auto rounded-2xl border border-gold/30 shadow-2xl object-contain">
+            <div class="mt-4 text-center">
+                <p id="lb-caption" class="font-serif text-xl text-gold-light font-semibold"></p>
+                <p id="lb-counter" class="text-xs text-gray-400 mt-1"></p>
+            </div>
+        </div>
+
+        <button onclick="changeLightbox(1)" aria-label="Ảnh tiếp theo" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-gold hover:text-obsidian-950 text-white flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ==================== THÔNG BÁO NỔI (TOAST) ==================== -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-[80] flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // ============================================================
+        // THAY ĐỔI DANH SÁCH 6 SỰ KIỆN NỔI BẬT TẠI ĐÂY
+        // ============================================================
+        const eventsData = [
+            {
+                id: 1,
+                category: 'conference',
+                categoryLabel: 'Hội nghị',
+                title: 'Hội Nghị Khách Hàng & Ra Mắt Sản Phẩm 2026',
+                scale: 'Quy mô: 500 khách mời • Hà Nội',
+                role: 'MC Song ngữ Việt - Anh',
+                image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80',
+                desc: 'Dẫn dắt phiên khai mạc, phần ra mắt dòng sản phẩm chiến lược và điều phối tọa đàm cùng ban lãnh đạo doanh nghiệp.'
+            },
+            {
+                id: 2,
+                category: 'gala',
+                categoryLabel: 'Gala Dinner',
+                title: 'Gala Dinner "Vươn Tầm Đẳng Cấp"',
+                scale: 'Quy mô: 800 khách mời • Trung tâm Hội nghị Quốc gia',
+                role: 'MC Chính Sân Khấu',
+                image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80',
+                desc: 'Đêm tiệc tri ân đối tác và vinh danh cá nhân xuất sắc, kết hợp hoàn hảo giữa phần lễ trang trọng và phần hội bùng nổ.'
+            },
+            {
+                id: 3,
+                category: 'opening',
+                categoryLabel: 'Khai trương',
+                title: 'Lễ Khai Trương Showroom Flagship',
+                scale: 'Quy mô: 300 khách VIP • Quận Hoàn Kiếm',
+                role: 'MC Nghi lễ Khai trương',
+                image: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80',
+                desc: 'Dẫn dắt nghi thức cắt băng khánh thành, đón tiếp khách mời danh dự và giới thiệu không gian trải nghiệm thương hiệu.'
+            },
+            {
+                id: 4,
+                category: 'wedding',
+                categoryLabel: 'Tiệc cưới',
+                title: 'Luxury Wedding: Tuấn Anh & Khánh Linh',
+                scale: 'Quy mô: 400 khách mời • JW Marriott Hà Nội',
+                role: 'Wedding MC Song ngữ',
+                image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80',
+                desc: 'Tiệc cưới sang trọng mang phong cách hiện đại, dẫn dắt nghi lễ thành hôn tinh tế và kết nối cảm xúc sâu lắng.'
+            },
+            {
+                id: 5,
+                category: 'gala',
+                categoryLabel: 'Gala Dinner',
+                title: 'Year End Party "Shine Together"',
+                scale: 'Quy mô: 1.000 nhân sự • Hà Nội',
+                role: 'MC Gala & Hoạt náo sân khấu',
+                image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80',
+                desc: 'Khuấy động không khí tiệc tất niên quy mô lớn với các tiết mục bốc thăm may mắn và giao lưu sân khấu sôi động.'
+            },
+            {
+                id: 6,
+                category: 'opening',
+                categoryLabel: 'Khai trương',
+                title: 'Lễ Khánh Thành Tổ Hợp Thương Mại',
+                scale: 'Quy mô: 450 khách mời • Hải Phòng',
+                role: 'MC Chính Sự Kiện',
+                image: 'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80',
+                desc: 'Chương trình lễ khánh thành quy mô lớn với sự tham dự của đại diện chính quyền, chủ đầu tư và các đơn vị báo chí.'
+            }
+        ];
+
+        // ============================================================
+        // THAY ĐỔI DANH SÁCH ẢNH THƯ VIỆN TẠI ĐÂY
+        // ============================================================
+        const galleryData = [
+            {
+                src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=80',
+                caption: 'Dẫn dắt Hội nghị Khách hàng 2026'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80',
+                caption: 'Gala Dinner Tri ân Doanh nghiệp'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80',
+                caption: 'Khoảnh khắc Luxury Wedding tại JW Marriott'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1000&q=80',
+                caption: 'Lễ Khai trương & Ra mắt Thương hiệu'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80',
+                caption: 'Sân khấu Year End Party 1.000 khách'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80',
+                caption: 'Tiệc tối sang trọng & Ấm cúng'
+            }
+        ];
+
+        let currentLightboxIndex = 0;
+
+        // 1. HEADER KÍNH MỜ & MENU MOBILE
+        const navbar = document.getElementById('navbar');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                navbar.classList.add('glass-header', 'py-3');
+                navbar.classList.remove('py-4');
+            } else {
+                navbar.classList.remove('glass-header', 'py-3');
+                navbar.classList.add('py-4');
+            }
+        });
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            menuIcon.className = isHidden ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-lg';
+            });
+        });
+
+        // 2. REVEAL ANIMATION KHI CUỘN (NHẸ & MƯỢT)
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // 3. RENDER & LỌC SỰ KIỆN
+        const eventsGrid = document.getElementById('events-grid');
+
+        function renderEvents(filter = 'all') {
+            const list = filter === 'all' ? eventsData : eventsData.filter(item => item.category === filter);
+            eventsGrid.innerHTML = list.map(ev => `
+                <div onclick="openEventModal(${ev.id})" class="luxury-card rounded-3xl overflow-hidden cursor-pointer group flex flex-col">
+                    <div class="relative aspect-[16/10] overflow-hidden img-fallback-bg">
+                        <img src="${ev.image}" alt="${ev.title}"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                             onerror="this.onerror=null; this.src='https://placehold.co/800x500/121216/d4af37?text=MC+Mai+Nhung';">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-medium bg-obsidian-950/80 backdrop-blur-md text-gold-light border border-gold/35">
+                            ${ev.categoryLabel}
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs text-gold-light mb-2">${ev.role}</p>
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white group-hover:text-gold-light transition-colors">
+                                ${ev.title}
+                            </h3>
+                            <p class="text-xs text-gray-400 mt-2">${ev.scale}</p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-gold font-medium">
+                            <span>Xem chi tiết</span>
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderEvents(btn.dataset.filter);
+            });
+        });
+
+        // 4. MODAL CHI TIẾT SỰ KIỆN
+        function openEventModal(id) {
+            const ev = eventsData.find(item => item.id === id);
+            if (!ev) return;
+            document.getElementById('em-img').src = ev.image;
+            document.getElementById('em-category').textContent = ev.categoryLabel;
+            document.getElementById('em-scale').textContent = ev.scale;
+            document.getElementById('em-title').textContent = ev.title;
+            document.getElementById('em-role').textContent = ev.role;
+            document.getElementById('em-desc').textContent = ev.desc;
+
+            const modal = document.getElementById('event-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeEventModal() {
+            const modal = document.getElementById('event-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // 5. THƯ VIỆN ẢNH & LIGHTBOX
+        const galleryGrid = document.getElementById('gallery-grid');
+
+        function renderGallery() {
+            galleryGrid.innerHTML = galleryData.map((item, idx) => `
+                <div onclick="openLightbox(${idx})" class="group relative rounded-2xl overflow-hidden aspect-[4/3] img-fallback-bg border border-white/10 cursor-pointer">
+                    <img src="${item.src}" alt="${item.caption}"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                         onerror="this.onerror=null; this.src='https://placehold.co/800x600/121216/d4af37?text=Gallery';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-950/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                        <p class="text-xs sm:text-sm text-gold-light font-medium">${item.caption}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightbox();
+            const lb = document.getElementById('lightbox-modal');
+            lb.classList.remove('hidden');
+            lb.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lb = document.getElementById('lightbox-modal');
+            lb.classList.add('hidden');
+            lb.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function changeLightbox(step) {
+            currentLightboxIndex = (currentLightboxIndex + step + galleryData.length) % galleryData.length;
+            updateLightbox();
+        }
+
+        function updateLightbox() {
+            const item = galleryData[currentLightboxIndex];
+            document.getElementById('lb-img').src = item.src;
+            document.getElementById('lb-caption').textContent = item.caption;
+            document.getElementById('lb-counter').textContent = `${currentLightboxIndex + 1} / ${galleryData.length}`;
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeEventModal();
+                closeLightbox();
+            }
+            const lbOpen = !document.getElementById('lightbox-modal').classList.contains('hidden');
+            if (lbOpen && e.key === 'ArrowRight') changeLightbox(1);
+            if (lbOpen && e.key === 'ArrowLeft') changeLightbox(-1);
+        });
+
+        // 6. COPY CLIPBOARD & TOAST THÔNG BÁO
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'pointer-events-auto flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-obsidian-800 border border-gold/50 text-white text-sm shadow-2xl transition-all duration-300 translate-y-4 opacity-0';
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-gold"></i><span>${message}</span>`;
+            container.appendChild(toast);
+
+            requestAnimationFrame(() => toast.classList.remove('translate-y-4', 'opacity-0'));
+            setTimeout(() => {
+                toast.classList.add('translate-y-4', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        function copyText(text, successMsg) {
+            const el = document.createElement('textarea');
+            el.value = text;
+            document.body.appendChild(el);
+            el.select();
+            try {
+                document.execCommand('copy');
+                showToast(successMsg);
+            } catch (err) {
+                showToast('Không thể sao chép tự động, vui lòng thử lại.');
+            }
+            document.body.removeChild(el);
+        }
+
+        // 7. XỬ LÝ FORM ĐẶT LỊCH (HỖ TRỢ FORMSPREE)
+        const bookingForm = document.getElementById('booking-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        bookingForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('bf-name').value.trim();
+            const phone = document.getElementById('bf-phone').value.trim();
+            const type = document.getElementById('bf-type').value;
+
+            if (!name || !phone || !type) {
+                formFeedback.className = 'p-4 rounded-xl text-sm bg-red-500/10 border border-red-500/40 text-red-300';
+                formFeedback.innerHTML = '<i class="fa-solid fa-circle-exclamation mr-2"></i>Vui lòng nhập đầy đủ Họ tên, Số điện thoại/Zalo và Loại sự kiện.';
+                formFeedback.classList.remove('hidden');
+                return;
+            }
+
+            const formspreeUrl = bookingForm.getAttribute('data-formspree');
+            if (formspreeUrl) {
+                try {
+                    const response = await fetch(formspreeUrl, {
+                        method: 'POST',
+                        body: new FormData(bookingForm),
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    if (!response.ok) throw new Error('Gửi thất bại');
+                } catch (err) {
+                    formFeedback.className = 'p-4 rounded-xl text-sm bg-red-500/10 border border-red-500/40 text-red-300';
+                    formFeedback.innerHTML = '<i class="fa-solid fa-circle-exclamation mr-2"></i>Có lỗi kết nối, vui lòng liên hệ trực tiếp qua Hotline/Zalo.';
+                    formFeedback.classList.remove('hidden');
+                    return;
+                }
+            }
+
+            formFeedback.className = 'p-4 rounded-xl text-sm bg-gold/10 border border-gold/40 text-gold-light';
+            formFeedback.innerHTML = `<i class="fa-solid fa-circle-check mr-2"></i>Cảm ơn <strong>${name}</strong>! Yêu cầu đặt lịch sự kiện <strong>${type}</strong> đã được ghi nhận. MC Mai Nhung sẽ liên hệ qua số <strong>${phone}</strong> trong thời gian sớm nhất.`;
+            formFeedback.classList.remove('hidden');
+
+            showToast('Gửi yêu cầu đặt lịch thành công!');
+            bookingForm.reset();
+        });
+
+        // Khởi tạo giao diện
+        window.addEventListener('DOMContentLoaded', () => {
+            renderEvents('all');
+            renderGallery();
+        });
+    </script>
+</body>
+</html>
